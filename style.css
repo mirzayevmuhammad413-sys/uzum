@@ -1,0 +1,1131 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  text-decoration: none;
+  list-style: none;
+ 
+}
+
+.sybhead {
+  background-color: rgb(243, 238, 238);
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  width: 100%;
+  height: 32px;
+  font-size: 17px;
+}
+
+.box1 {
+  display: flex;
+}
+.head1 {
+  padding-left: 10px;
+}
+.head3 {
+  padding-right: 10px;
+}
+.box2 {
+  color: gray;
+}
+.box3 {
+  display: flex;
+  align-items: center;
+}
+.him {
+  display: flex;
+  gap: 10px;
+  margin-left: 20px;
+}
+.btn {
+  color: rgb(120, 63, 175);
+  width: 120px;
+  height: 40px;
+  border-radius: 4px;
+  border: none;
+  font-size: 17px;
+  flex-direction: row;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.btn img {
+  padding-right: 5px;
+}
+.login {
+  display: flex;
+  gap: 10px;
+  font-size: 18px;
+}
+.sybContainer {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  margin-top: 20px;
+}
+
+.nav {
+  color: gray;
+}
+.box5 {
+  display: flex;
+  gap: 10px;
+  margin-right: 60px;
+}
+.sybcont {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 20px;
+}
+.nav ul {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+}
+.x {
+  color: gray;
+  margin-left: 62px;
+}
+.img1 {
+  font-size: 28px;
+  display: flex;
+  align-items: center;
+  margin-top: 48px;
+  margin-left: 135px;
+}
+.img2 {
+  font-size: 28px;
+  display: flex;
+  align-items: center;
+  margin-top: 48px;
+  margin-right: 800px;
+}
+.srs {
+  margin-top: 14px;
+}
+.biguzum {
+  margin-top: 70px;
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.biguzum1 {
+  margin-top: 20px;
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.image {
+  background-image: url(assets/img8.png);
+  border-radius: 10px;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  width: 232px;
+  height: 309px;
+  position: relative;
+}
+.image2 {
+  background-image: url(assets/f1.png);
+  border-radius: 10px;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  width: 232px;
+  height: 309px;
+  position: relative;
+}
+.image3 {
+  background-image: url(assets/f2.png);
+  border-radius: 10px;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  width: 232px;
+  height: 309px;
+  position: relative;
+}
+.image4 {
+  background-image: url(assets/f3.png);
+  border-radius: 10px;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  width: 232px;
+  height: 309px;
+  position: relative;
+}
+.image5 {
+  background-image: url(assets/f4.png);
+  border-radius: 10px;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  width: 232px;
+  height: 309px;
+  position: relative;
+}
+.image6 {
+  background-image: url(assets/f5.png);
+  border-radius: 10px;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  width: 232px;
+  height: 309px;
+  position: relative;
+}
+.image7 {
+  background-image: url(assets/f6.png);
+  border-radius: 10px;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  width: 232px;
+  height: 309px;
+  position: relative;
+}
+.image8 {
+  background-image: url(assets/f7.png);
+  border-radius: 10px;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  width: 232px;
+  height: 309px;
+  position: relative;
+}
+.image9 {
+  background-image: url(assets/f8.png);
+  border-radius: 10px;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  width: 232px;
+  height: 309px;
+  position: relative;
+}
+.image10 {
+  background-image: url(assets/f9.png);
+  border-radius: 10px;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  width: 232px;
+  height: 309px;
+  position: relative;
+}
+.fa-heart {
+  position: absolute;
+  left: 201px;
+  top: 12px;
+}
+.section1 {
+  width: 1, 240px;
+  margin-left: 35px;
+}
+.image button {
+  background-color: #7000ff;
+  border: none;
+  border-radius: 4px;
+  color: white;
+  position: absolute;
+  bottom: 5px;
+  padding: 8px;
+}
+.image2 button {
+  background-color: #7000ff;
+  border: none;
+  border-radius: 4px;
+  color: white;
+  position: absolute;
+  bottom: 5px;
+  padding: 8px;
+}
+.image3 button {
+  background-color: #7000ff;
+  border: none;
+  border-radius: 4px;
+  color: white;
+  position: absolute;
+  bottom: 5px;
+  padding: 8px;
+}
+.image4 button {
+  background-color: #7000ff;
+  border: none;
+  border-radius: 4px;
+  color: white;
+  position: absolute;
+  bottom: 5px;
+  padding: 8px;
+}
+.image5 button {
+  background-color: #7000ff;
+  border: none;
+  border-radius: 4px;
+  color: white;
+  position: absolute;
+  bottom: 5px;
+  padding: 8px;
+}
+.image6 button {
+  background-color: #7000ff;
+  border: none;
+  border-radius: 4px;
+  color: white;
+  position: absolute;
+  bottom: 5px;
+  padding: 8px;
+}
+.image7 button {
+  background-color: #7000ff;
+  border: none;
+  border-radius: 4px;
+  color: white;
+  position: absolute;
+  bottom: 5px;
+  padding: 8px;
+}
+.image8 button {
+  background-color: #7000ff;
+  border: none;
+  border-radius: 4px;
+  color: white;
+  position: absolute;
+  bottom: 5px;
+  padding: 8px;
+}
+.image9 button {
+  background-color: #7000ff;
+  border: none;
+  border-radius: 4px;
+  color: white;
+  position: absolute;
+  bottom: 5px;
+  padding: 8px;
+}
+.image10 button {
+  background-color: #7000ff;
+  border: none;
+  border-radius: 4px;
+  color: white;
+  position: absolute;
+  bottom: 5px;
+  padding: 8px;
+}
+.fa-star {
+  color: orange;
+}
+.sybtext {
+  width: 216px;
+  height: 31px;
+  font-size: 14px;
+  margin-top: 12px;
+}
+.sybtext1 {
+  color: gray;
+  font-size: 14px;
+  padding-top: 5px;
+}
+.btn1 {
+  width: 93px;
+  height: 20px;
+
+  border-radius: 4px;
+  border: none;
+  background-color: yellow;
+  margin-top: 8px;
+  font-size: 12px;
+}
+.div1 {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 17px;
+  margin-bottom: 32px;
+}
+.peading {
+  font-size: 12px;
+  color: gray;
+  text-decoration: line-through;
+}
+.kichuzum {
+  width: 232px;
+}
+.boxdiv {
+  height: 56px;
+  display: flex;
+  align-items: center;
+  width: 60%;
+  justify-content: center;
+  margin: 140px 350px;
+  background-color: #f2f4f7;
+}
+.imag1 {
+  background-image: url(assets/m1.png);
+  border-radius: 10px;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  width: 232px;
+  height: 309px;
+  position: relative;
+}
+.imag2 {
+  background-image: url(assets/m2.png);
+  border-radius: 10px;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  width: 232px;
+  height: 309px;
+  position: relative;
+}
+.imag3 {
+  background-image: url(assets/m3.png);
+  border-radius: 10px;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  width: 232px;
+  height: 309px;
+  position: relative;
+}
+.imag4 {
+  background-image: url(assets/m4.png);
+  border-radius: 10px;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  width: 232px;
+  height: 309px;
+  position: relative;
+}
+.imag5 {
+  background-image: url(assets/m5.png);
+  border-radius: 10px;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  width: 232px;
+  height: 309px;
+  position: relative;
+}
+.imag1 button {
+  background-color: #7000ff;
+  border: none;
+  border-radius: 4px;
+  color: white;
+  position: absolute;
+  bottom: 5px;
+  padding: 8px;
+}
+.imag2 button {
+  background-color: #7000ff;
+  border: none;
+  border-radius: 4px;
+  color: white;
+  position: absolute;
+  bottom: 5px;
+  padding: 8px;
+}
+.imag3 button {
+  background-color: #7000ff;
+  border: none;
+  border-radius: 4px;
+  color: white;
+  position: absolute;
+  bottom: 5px;
+  padding: 8px;
+}
+.imag4 button {
+  background-color: #7000ff;
+  border: none;
+  border-radius: 4px;
+  color: white;
+  position: absolute;
+  bottom: 5px;
+  padding: 8px;
+}
+.imag5 button {
+  background-color: #7000ff;
+  border: none;
+  border-radius: 4px;
+  color: white;
+  position: absolute;
+  bottom: 5px;
+  padding: 8px;
+}
+.imagem6 {
+  background-image: url(assets/f5.png);
+  border-radius: 10px;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  width: 232px;
+  height: 309px;
+  position: relative;
+}
+.imagem7 {
+  background-image: url(assets/f6.png);
+  border-radius: 10px;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  width: 232px;
+  height: 309px;
+  position: relative;
+}
+.imagem8 {
+  background-image: url(assets/f7.png);
+  border-radius: 10px;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  width: 232px;
+  height: 309px;
+  position: relative;
+}
+.imagem9 {
+  background-image: url(assets/f8.png);
+  border-radius: 10px;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  width: 232px;
+  height: 309px;
+  position: relative;
+}
+.imagem10 {
+  background-image: url(assets/f9.png);
+  border-radius: 10px;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  width: 232px;
+  height: 309px;
+  position: relative;
+}
+.imagem6 button {
+  background-color: #7000ff;
+  border: none;
+  border-radius: 4px;
+  color: white;
+  position: absolute;
+  bottom: 5px;
+  padding: 8px;
+}
+.imagem7 button {
+  background-color: #7000ff;
+  border: none;
+  border-radius: 4px;
+  color: white;
+  position: absolute;
+  bottom: 5px;
+  padding: 8px;
+}
+.imagem8 button {
+  background-color: #7000ff;
+  border: none;
+  border-radius: 4px;
+  color: white;
+  position: absolute;
+  bottom: 5px;
+  padding: 8px;
+}
+.imagem9 button {
+  background-color: #7000ff;
+  border: none;
+  border-radius: 4px;
+  color: white;
+  position: absolute;
+  bottom: 5px;
+  padding: 8px;
+}
+.imagem10 button {
+  background-color: #7000ff;
+  border: none;
+  border-radius: 4px;
+  color: white;
+  position: absolute;
+  bottom: 5px;
+  padding: 8px;
+}
+.muhammad1 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 125px;
+  margin-bottom: 125px;
+}
+.muhammad1 img {
+  width: 95%;
+  height: 30%;
+}
+.muhammad2 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 125px;
+  margin-bottom: 125px;
+}
+.muhammad2 img {
+  width: 80%;
+  height: 30%;
+}
+.imagei {
+  background-image: url(assets/i1.png);
+  border-radius: 10px;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  width: 232px;
+  height: 309px;
+  position: relative;
+}
+.imagei2 {
+  background-image: url(assets/i2.png);
+  border-radius: 10px;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  width: 232px;
+  height: 309px;
+  position: relative;
+}
+.imagei3 {
+  background-image: url(assets/i3.png);
+  border-radius: 10px;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  width: 232px;
+  height: 309px;
+  position: relative;
+}
+.imagei4 {
+  background-image: url(assets/i4.png);
+  border-radius: 10px;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  width: 232px;
+  height: 309px;
+  position: relative;
+}
+.imagei5 {
+  background-image: url(assets/i5.png);
+  border-radius: 10px;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  width: 232px;
+  height: 309px;
+  position: relative;
+}
+.imagei button {
+  background-color: #7000ff;
+  border: none;
+  border-radius: 4px;
+  color: white;
+  position: absolute;
+  bottom: 5px;
+  padding: 8px;
+}
+.imagei2 button {
+  background-color: #7000ff;
+  border: none;
+  border-radius: 4px;
+  color: white;
+  position: absolute;
+  bottom: 5px;
+  padding: 8px;
+}
+.imagei3 button {
+  background-color: #7000ff;
+  border: none;
+  border-radius: 4px;
+  color: white;
+  position: absolute;
+  bottom: 5px;
+  padding: 8px;
+}
+.imagei4 button {
+  background-color: #7000ff;
+  border: none;
+  border-radius: 4px;
+  color: white;
+  position: absolute;
+  bottom: 5px;
+  padding: 8px;
+}
+.imagei5 button {
+  background-color: #7000ff;
+  border: none;
+  border-radius: 4px;
+  color: white;
+  position: absolute;
+  bottom: 5px;
+  padding: 8px;
+}
+.footkatta{
+    display: flex;
+    justify-content: center;
+    gap: 150px;
+    flex-wrap: wrap;
+    
+}
+footer{
+    font-family: 'Roboto';
+    width: 100%;
+    height: 300px;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+.foottitle h4{
+    padding-bottom: 16px;
+
+}
+.foottitle p{
+    padding-bottom: 16px;
+    color: gray;
+    
+}
+.fottit{
+   margin-bottom: 16px;
+    
+
+}
+.foottext img{
+    width: 212px;
+    height: 24px;
+    
+    margin-bottom: 48px;
+}
+.fotkic img{
+    width: 176px;
+    height: 50px;
+}
+.footerm{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin-top: 40px;
+    width: 100%;
+    height: 50px;
+}
+.footerm p{
+    color: gray;
+    font-size: 11px;
+}
+.imaget {
+  background-image: url(assets/t1.png);
+  border-radius: 10px;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  width: 232px;
+  height: 309px;
+  position: relative;
+}
+.imaget2 {
+  background-image: url(assets/t2.png);
+  border-radius: 10px;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  width: 232px;
+  height: 309px;
+  position: relative;
+}
+.imaget3 {
+  background-image: url(assets/t3.png);
+  border-radius: 10px;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  width: 232px;
+  height: 309px;
+  position: relative;
+}
+.imaget4 {
+  background-image: url(assets/t4.png);
+  border-radius: 10px;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  width: 232px;
+  height: 309px;
+  position: relative;
+}
+.imaget5 {
+  background-image: url(assets/t5.png);
+  border-radius: 10px;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  width: 232px;
+  height: 309px;
+  position: relative;
+}
+.imaget button {
+  background-color: #7000ff;
+  border: none;
+  border-radius: 4px;
+  color: white;
+  position: absolute;
+  bottom: 0px;
+  padding: 8px;
+}
+.imaget2 button {
+  background-color: #7000ff;
+  border: none;
+  border-radius: 4px;
+  color: white;
+  position: absolute;
+  bottom: 0px;
+  padding: 8px;
+}
+.imaget3 button {
+  background-color: #7000ff;
+  border: none;
+  border-radius: 4px;
+  color: white;
+  position: absolute;
+  bottom: 0px;
+  padding: 8px;
+}
+.imagea {
+  background-image: url(assets/mm1.png);
+  border-radius: 10px;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  width: 232px;
+  height: 309px;
+  position: relative;
+}
+.imagea2 {
+  background-image: url(assets/mm2.png);
+  border-radius: 10px;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  width: 232px;
+  height: 309px;
+  position: relative;
+}
+.imagea3 {
+  background-image: url(assets/mm3.png);
+  border-radius: 10px;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  width: 232px;
+  height: 309px;
+  position: relative;
+}
+.imagea4 {
+  background-image: url(assets/mm4.png);
+  border-radius: 10px;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  width: 232px;
+  height: 309px;
+  position: relative;
+}
+.imagea5 {
+  background-image: url(assets/mm5.png);
+  border-radius: 10px;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  width: 232px;
+  height: 309px;
+  position: relative;
+}
+.imagea button {
+  background-color: #7000ff;
+  border: none;
+  border-radius: 4px;
+  color: white;
+  position: absolute;
+  bottom: 0px;
+  padding: 8px;
+}
+.imagea2 button {
+  background-color: #7000ff;
+  border: none;
+  border-radius: 4px;
+  color: white;
+  position: absolute;
+  bottom: 0px;
+  padding: 8px;
+}
+.imageim {
+  background-image: url(assets/im1.png);
+  border-radius: 10px;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  width: 232px;
+  height: 309px;
+  position: relative;
+}
+.imageim2 {
+  background-image: url(assets/im2.png);
+  border-radius: 10px;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  width: 232px;
+  height: 309px;
+  position: relative;
+}
+.imageim3 {
+  background-image: url(assets/im3.png);
+  border-radius: 10px;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  width: 232px;
+  height: 309px;
+  position: relative;
+}
+.imageim4 {
+  background-image: url(assets/im4.png);
+  border-radius: 10px;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  width: 232px;
+  height: 309px;
+  position: relative;
+}
+.imageim5 {
+  background-image: url(assets/im5.png);
+  border-radius: 10px;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  width: 232px;
+  height: 309px;
+  position: relative;
+}
+.imageim button {
+  background-color: #7000ff;
+  border: none;
+  border-radius: 4px;
+  color: white;
+  position: absolute;
+  bottom: 5px;
+  padding: 8px;
+}
+.imageim2 button {
+  background-color: #7000ff;
+  border: none;
+  border-radius: 4px;
+  color: white;
+  position: absolute;
+  bottom: 5px;
+  padding: 8px;
+}
+.imageim3 button {
+  background-color: #7000ff;
+  border: none;
+  border-radius: 4px;
+  color: white;
+  position: absolute;
+  bottom: 5px;
+  padding: 8px;
+}
+.imageim4 button {
+  background-color: #7000ff;
+  border: none;
+  border-radius: 4px;
+  color: white;
+  position: absolute;
+  bottom: 5px;
+  padding: 8px;
+}
+.imageim5 button {
+  background-color: #7000ff;
+  border: none;
+  border-radius: 4px;
+  color: white;
+  position: absolute;
+  bottom: 5px;
+  padding: 8px;
+}
+.imageimg {
+  background-image: url(assets/b1.png);
+  border-radius: 10px;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  width: 232px;
+  height: 309px;
+  position: relative;
+}
+.imageimg2 {
+  background-image: url(assets/b2.png);
+  border-radius: 10px;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  width: 232px;
+  height: 309px;
+  position: relative;
+}
+.imageimg3 {
+  background-image: url(assets/b3.png);
+  border-radius: 10px;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  width: 232px;
+  height: 309px;
+  position: relative;
+}
+.imageimg4 {
+  background-image: url(assets/b4.png);
+  border-radius: 10px;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  width: 232px;
+  height: 309px;
+  position: relative;
+}
+.imageimg5 {
+  background-image: url(assets/b5.png);
+  border-radius: 10px;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  width: 232px;
+  height: 309px;
+  position: relative;
+}
+.imageimg button {
+  background-color: #7000ff;
+  border: none;
+  border-radius: 4px;
+  color: white;
+  position: absolute;
+  bottom: 5px;
+  padding: 8px;
+}
+.imageimg2 button {
+  background-color: #7000ff;
+  border: none;
+  border-radius: 4px;
+  color: white;
+  position: absolute;
+  bottom: 5px;
+  padding: 8px;
+}
+.imageimg3 button {
+  background-color: #7000ff;
+  border: none;
+  border-radius: 4px;
+  color: white;
+  position: absolute;
+  bottom: 5px;
+  padding: 8px;
+}
+.imageimg4 button {
+  background-color: #7000ff;
+  border: none;
+  border-radius: 4px;
+  color: white;
+  position: absolute;
+  bottom: 5px;
+  padding: 8px;
+}
+.imageimg5 button {
+  background-color: #7000ff;
+  border: none;
+  border-radius: 4px;
+  color: white;
+  position: absolute;
+  bottom: 5px;
+  padding: 8px;
+}
+@media (max-width: 1200px) {
+ 
+  .foottext{
+    display: none;
+  }
+  .boxdiv{
+    margin: 0;
+    margin-left: 50px;
+    display: flex;
+    justify-content: center;
+    
+  }
+  .sybhead{
+    display: none;
+  }
+}
+@media (max-width: 992px) {
+ 
+
+  .nav ul {
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  .img1 {
+    margin-left: 20px;
+    font-size: 22px;
+  }
+   .foottext{
+    display: none;
+  }
+
+  .boxdiv{
+    margin: 0;
+    margin-left: 50px;
+    display: flex;
+    justify-content: center;
+    
+  }
+}
+@media (max-width: 768px) {
+  
+
+  .nav {
+    display: none;
+  }
+
+  .login {
+    display: none;
+  }
+
+  .sybContainer {
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+  }
+   .foottext{
+    display: none;
+  }
+ 
+  .boxdiv{
+    margin: 0;
+    margin-left: 50px;
+    display: flex;
+    justify-content: center;
+    
+  }
+}
